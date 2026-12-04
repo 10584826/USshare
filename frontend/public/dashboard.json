@@ -1,27 +1,28 @@
 {
-  "generated_at": "2026-12-04T13:37:17.689747+00:00",
+  "generated_at": "2026-12-04T21:39:04.397614+00:00",
   "data_updated_at": "2026-12-04T13:37:17.689747+00:00",
   "health": {
-    "status": "partial",
+    "status": "error",
     "is_stale": true,
-    "generated_at": "2026-12-04T13:37:17.689747+00:00",
+    "generated_at": "2026-12-04T21:39:04.397614+00:00",
     "market": {
-      "status": "ok",
-      "successful_count": 4,
-      "failed_count": 0
+      "status": "error",
+      "successful_count": 0,
+      "failed_count": 4
     },
     "watchlist": {
-      "status": "ok",
-      "scanned_count": 14,
-      "failed_count": 0
+      "status": "partial",
+      "scanned_count": 0,
+      "failed_count": 14
     },
     "news": {
       "status": "partial",
-      "article_count": 5,
+      "article_count": 6,
       "failed_count": 2
     },
-    "total_error_count": 2,
-    "message": "部分資料來源暫時失敗，頁面內容可能不完整。"
+    "total_error_count": 20,
+    "message": "目前市場資料暫時無法取得，以下顯示上一份正常資料。",
+    "fallback_used": true
   },
   "market": {
     "is_demo": false,
