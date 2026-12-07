@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T01:10:43.209800+00:00",
-  "data_updated_at": "2026-12-07T01:10:43.209800+00:00",
+  "generated_at": "2026-12-07T09:47:36.845619+00:00",
+  "data_updated_at": "2026-12-07T09:47:36.845619+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-07T01:10:43.209800+00:00",
+    "generated_at": "2026-12-07T09:47:36.845619+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 1,
+      "article_count": 2,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -97,18 +97,18 @@
     ],
     "vix": {
       "symbol": "^VIX",
-      "latest_price": 21.67,
-      "previous_close": 18.46,
-      "daily_change_percent": 17.39,
-      "sma50": 19.93,
-      "rsi14": 48.43,
+      "latest_price": 21.4,
+      "previous_close": 21.67,
+      "daily_change_percent": -1.25,
+      "sma50": 20.03,
+      "rsi14": 44.54,
       "volume_ratio_20d": null,
       "trend_direction": "above",
-      "trend_days": 1,
+      "trend_days": 2,
       "status": "bullish",
       "status_text": "偏多",
       "explanation": "價格在 50 日均線之上；RSI 位於相對中間區域",
-      "data_points": 130,
+      "data_points": 129,
       "data_source": "Yahoo Finance Chart endpoint",
       "from_cache": false
     },
@@ -657,13 +657,29 @@
   "news": {
     "top_stories": [
       {
+        "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+        "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+        "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-07 02:37 UTC",
+        "published_at": "2026-12-07T02:37:00+00:00",
+        "age_hours": 7.18,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, analyst"
+        ],
+        "related_symbols": []
+      },
+      {
         "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
         "summary": "MarketWatch looks behind the curtain for a peek at what overnight trading already looks like for individual investors.",
         "link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-06 17:32 UTC",
         "published_at": "2026-12-06T17:32:00+00:00",
-        "age_hours": 7.65,
+        "age_hours": 16.26,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -675,7 +691,7 @@
     ],
     "sentiment_summary": {
       "positive": 0,
-      "neutral": 1,
+      "neutral": 2,
       "negative": 0
     },
     "errors": [
