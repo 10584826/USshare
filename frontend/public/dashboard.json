@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T22:21:37.455163+00:00",
-  "data_updated_at": "2026-12-08T22:21:37.455163+00:00",
+  "generated_at": "2026-12-09T07:08:35.357699+00:00",
+  "data_updated_at": "2026-12-09T07:08:35.357699+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-08T22:21:37.455163+00:00",
+    "generated_at": "2026-12-09T07:08:35.357699+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -33,7 +33,7 @@
         "daily_change_percent": 0.45,
         "sma50": 752.06,
         "rsi14": 46.76,
-        "volume_ratio_20d": 0.57,
+        "volume_ratio_20d": 0.58,
         "trend_direction": "below",
         "trend_days": 27,
         "status": "neutral",
@@ -50,7 +50,7 @@
         "daily_change_percent": 0.86,
         "sma50": 694.55,
         "rsi14": 48.13,
-        "volume_ratio_20d": 0.59,
+        "volume_ratio_20d": 0.6,
         "trend_direction": "below",
         "trend_days": 28,
         "status": "neutral",
@@ -67,7 +67,7 @@
         "daily_change_percent": 0.61,
         "sma50": 514.0,
         "rsi14": 50.15,
-        "volume_ratio_20d": 0.57,
+        "volume_ratio_20d": 0.59,
         "trend_direction": "below",
         "trend_days": 16,
         "status": "neutral",
@@ -139,7 +139,7 @@
         "daily_change_percent": 0.45,
         "sma50": 752.06,
         "rsi14": 46.76,
-        "volume_ratio_20d": 0.57,
+        "volume_ratio_20d": 0.58,
         "trend_direction": "below",
         "trend_days": 27,
         "status": "neutral",
@@ -156,7 +156,7 @@
         "daily_change_percent": 0.86,
         "sma50": 694.55,
         "rsi14": 48.13,
-        "volume_ratio_20d": 0.59,
+        "volume_ratio_20d": 0.6,
         "trend_direction": "below",
         "trend_days": 28,
         "status": "neutral",
@@ -173,7 +173,7 @@
         "daily_change_percent": 0.61,
         "sma50": 514.0,
         "rsi14": 50.15,
-        "volume_ratio_20d": 0.57,
+        "volume_ratio_20d": 0.59,
         "trend_direction": "below",
         "trend_days": 16,
         "status": "neutral",
@@ -207,7 +207,7 @@
         "daily_change_percent": 1.31,
         "sma50": 345.18,
         "rsi14": 52.26,
-        "volume_ratio_20d": 0.89,
+        "volume_ratio_20d": 0.91,
         "trend_direction": "above",
         "trend_days": 24,
         "status": "bullish",
@@ -224,7 +224,7 @@
         "daily_change_percent": 3.99,
         "sma50": 514.94,
         "rsi14": 37.61,
-        "volume_ratio_20d": 0.97,
+        "volume_ratio_20d": 1.0,
         "trend_direction": "below",
         "trend_days": 16,
         "status": "bearish",
@@ -258,7 +258,7 @@
         "daily_change_percent": 1.63,
         "sma50": 256.18,
         "rsi14": 50.95,
-        "volume_ratio_20d": 0.69,
+        "volume_ratio_20d": 0.7,
         "trend_direction": "above",
         "trend_days": 1,
         "status": "bullish",
@@ -292,7 +292,7 @@
         "daily_change_percent": -1.11,
         "sma50": 309.07,
         "rsi14": 52.35,
-        "volume_ratio_20d": 0.82,
+        "volume_ratio_20d": 0.89,
         "trend_direction": "below",
         "trend_days": 37,
         "status": "neutral",
@@ -309,7 +309,7 @@
         "daily_change_percent": -0.93,
         "sma50": 382.34,
         "rsi14": 45.97,
-        "volume_ratio_20d": 1.19,
+        "volume_ratio_20d": 1.21,
         "trend_direction": "below",
         "trend_days": 2,
         "status": "neutral",
@@ -326,7 +326,7 @@
         "daily_change_percent": 0.59,
         "sma50": 335.8,
         "rsi14": 41.09,
-        "volume_ratio_20d": 0.76,
+        "volume_ratio_20d": 0.79,
         "trend_direction": "below",
         "trend_days": 3,
         "status": "bearish",
@@ -571,14 +571,15 @@
         "type": "risk",
         "severity": "warning",
         "title": "TSLA 風險評分偏高",
-        "message": "TSLA 目前評分為 -2，技術條件偏弱或短線風險較高。判斷因素：價格低於或等於 50 日均線；RSI 處於中間區域。這不是沽出指令，請配合新聞、估值和個人風險承受能力判斷。",
-        "reason": "價格低於或等於 50 日均線；RSI 處於中間區域",
+        "message": "TSLA 目前評分為 -1，技術條件偏弱或短線風險較高。判斷因素：價格低於或等於 50 日均線；RSI 處於中間區域；成交量高於 20 日平均。這不是沽出指令，請配合新聞、估值和個人風險承受能力判斷。",
+        "reason": "價格低於或等於 50 日均線；RSI 處於中間區域；成交量高於 20 日平均",
         "factors": [
           "價格低於或等於 50 日均線",
-          "RSI 處於中間區域"
+          "RSI 處於中間區域",
+          "成交量高於 20 日平均"
         ],
-        "score": -2,
-        "signal_strength": "medium",
+        "score": -1,
+        "signal_strength": "low",
         "daily_change_percent": -0.93,
         "trend_direction": "below",
         "trend_days": 2,
@@ -653,13 +654,51 @@
   "news": {
     "top_stories": [
       {
+        "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+        "summary": "Tesla has shed more than $180 billion in market cap since talks with SpaceX were called off.",
+        "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 23:15 UTC",
+        "published_at": "2026-12-08T23:15:00+00:00",
+        "age_hours": 7.9,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 4,
+        "relevance_reasons": [
+          "匹配 watchlist：TSLA",
+          "包含市場關鍵字：stock, market, merger"
+        ],
+        "related_symbols": [
+          "TSLA"
+        ]
+      },
+      {
+        "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+        "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+        "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 22:20 UTC",
+        "published_at": "2026-12-08T22:20:00+00:00",
+        "age_hours": 8.81,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 4,
+        "relevance_reasons": [
+          "匹配 watchlist：NVDA",
+          "包含市場關鍵字：wall street"
+        ],
+        "related_symbols": [
+          "NVDA"
+        ]
+      },
+      {
         "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
         "summary": "S&P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
         "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-08 22:16 UTC",
         "published_at": "2026-12-08T22:16:00+00:00",
-        "age_hours": 0.1,
+        "age_hours": 8.88,
         "sentiment": "negative",
         "sentiment_reason": "市場負面關鍵字較多",
         "relevance_score": 4,
@@ -673,85 +712,50 @@
         ]
       },
       {
-        "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-        "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-        "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 19:56 UTC",
-        "published_at": "2026-12-08T19:56:00+00:00",
-        "age_hours": 2.43,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 4,
-        "relevance_reasons": [
-          "匹配 watchlist：NVDA",
-          "包含市場關鍵字：wall street"
-        ],
-        "related_symbols": [
-          "NVDA"
-        ]
-      },
-      {
-        "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-        "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
-        "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 22:06 UTC",
-        "published_at": "2026-12-08T22:06:00+00:00",
-        "age_hours": 0.26,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, fed"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "Lululemon has gotten off to a tough start this holiday season",
-        "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
-        "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 22:00 UTC",
-        "published_at": "2026-12-08T22:00:00+00:00",
-        "age_hours": 0.36,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：forecast"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "Has inflation peaked? This bond giant says yes.",
-        "summary": "Pimco has made a bold contrarian call. Here’s what investors need to consider.",
-        "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 21:56 UTC",
-        "published_at": "2026-12-08T21:56:00+00:00",
-        "age_hours": 0.43,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：inflation, investor, bond"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+        "title": "How to stop money anxiety from ruining your holidays",
         "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
         "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-08 20:40 UTC",
-        "published_at": "2026-12-08T20:40:00+00:00",
-        "age_hours": 1.7,
+        "published": "2026-12-09 04:08 UTC",
+        "published_at": "2026-12-09T04:08:00+00:00",
+        "age_hours": 3.01,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
         "relevance_reasons": [
           "包含市場關鍵字：stock, market"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+        "summary": "The yoga-wear maker trimmed its full-year forecast, citing “softer sales trends during the Cyber Five period.”",
+        "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-09 01:03 UTC",
+        "published_at": "2026-12-09T01:03:00+00:00",
+        "age_hours": 6.1,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：forecast, dow"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+        "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+        "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 22:26 UTC",
+        "published_at": "2026-12-08T22:26:00+00:00",
+        "age_hours": 8.71,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, shares, analyst"
         ],
         "related_symbols": []
       }
