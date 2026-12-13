@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T03:18:07.679502+00:00",
-  "data_updated_at": "2026-12-13T03:18:07.679502+00:00",
+  "generated_at": "2026-12-13T18:27:41.710810+00:00",
+  "data_updated_at": "2026-12-13T18:27:41.710810+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-13T03:18:07.679502+00:00",
+    "generated_at": "2026-12-13T18:27:41.710810+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 3,
+      "article_count": 4,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -651,13 +651,33 @@
   "news": {
     "top_stories": [
       {
-        "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-        "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
-        "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+        "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+        "summary": "Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.",
+        "link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-12 19:50 UTC",
-        "published_at": "2026-12-12T19:50:00+00:00",
-        "age_hours": 7.47,
+        "published": "2026-12-13 15:00 UTC",
+        "published_at": "2026-12-13T15:00:00+00:00",
+        "age_hours": 3.47,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 4,
+        "relevance_reasons": [
+          "匹配 watchlist：SPY, NVDA",
+          "包含市場關鍵字：profit, s&p, quarter"
+        ],
+        "related_symbols": [
+          "SPY",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+        "summary": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+        "link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-13 15:56 UTC",
+        "published_at": "2026-12-13T15:56:00+00:00",
+        "age_hours": 2.53,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -667,34 +687,34 @@
         "related_symbols": []
       },
       {
-        "title": "These investors didn’t blink when their retirement accounts fell 30%",
-        "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
-        "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+        "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+        "summary": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+        "link": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-12 18:41 UTC",
-        "published_at": "2026-12-12T18:41:00+00:00",
-        "age_hours": 8.62,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
+        "published": "2026-12-13 14:00 UTC",
+        "published_at": "2026-12-13T14:00:00+00:00",
+        "age_hours": 4.47,
+        "sentiment": "negative",
+        "sentiment_reason": "市場負面關鍵字較多",
         "relevance_score": 1,
         "relevance_reasons": [
-          "包含市場關鍵字：investor"
+          "包含市場關鍵字：market, markets, fed"
         ],
         "related_symbols": []
       },
       {
-        "title": "Finfluencer Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
-        "summary": "You can tiptoe into investing with just a few dollars — but eventually you need a strategy for “real wealth.”",
-        "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+        "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+        "summary": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+        "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-12 17:27 UTC",
-        "published_at": "2026-12-12T17:27:00+00:00",
-        "age_hours": 9.86,
+        "published": "2026-12-12 19:50 UTC",
+        "published_at": "2026-12-12T19:50:00+00:00",
+        "age_hours": 22.63,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
         "relevance_reasons": [
-          "包含市場關鍵字：shares"
+          "包含市場關鍵字：fed, inflation"
         ],
         "related_symbols": []
       }
@@ -702,7 +722,7 @@
     "sentiment_summary": {
       "positive": 0,
       "neutral": 3,
-      "negative": 0
+      "negative": 1
     },
     "errors": [
       "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories",
