@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T05:14:19.656246+00:00",
-  "data_updated_at": "2026-12-15T05:14:19.656246+00:00",
+  "generated_at": "2026-12-16T01:10:21.838818+00:00",
+  "data_updated_at": "2026-12-16T01:10:21.838818+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-15T05:14:19.656246+00:00",
+    "generated_at": "2026-12-16T01:10:21.838818+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 6,
+      "article_count": 3,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -33,13 +33,13 @@
         "daily_change_percent": -1.11,
         "sma50": 747.47,
         "rsi14": 34.65,
-        "volume_ratio_20d": 0.85,
+        "volume_ratio_20d": 0.86,
         "trend_direction": "below",
         "trend_days": 31,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 顯示可能偏超賣",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -50,13 +50,13 @@
         "daily_change_percent": -1.37,
         "sma50": 686.34,
         "rsi14": 43.04,
-        "volume_ratio_20d": 0.69,
+        "volume_ratio_20d": 0.7,
         "trend_direction": "below",
         "trend_days": 32,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -73,7 +73,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -84,31 +84,31 @@
         "daily_change_percent": -0.89,
         "sma50": 274.55,
         "rsi14": 42.36,
-        "volume_ratio_20d": 1.17,
+        "volume_ratio_20d": 1.18,
         "trend_direction": "below",
         "trend_days": 7,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       }
     ],
     "vix": {
       "symbol": "^VIX",
-      "latest_price": 24.61,
-      "previous_close": 23.25,
-      "daily_change_percent": 5.85,
-      "sma50": 20.81,
-      "rsi14": 46.99,
+      "latest_price": 25.4,
+      "previous_close": 24.61,
+      "daily_change_percent": 3.21,
+      "sma50": 21.02,
+      "rsi14": 44.83,
       "volume_ratio_20d": null,
       "trend_direction": "above",
-      "trend_days": 7,
+      "trend_days": 8,
       "status": "bullish",
       "status_text": "偏多",
       "explanation": "價格在 50 日均線之上；RSI 位於相對中間區域",
-      "data_points": 129,
+      "data_points": 130,
       "data_source": "Yahoo Finance Chart endpoint",
       "from_cache": false
     },
@@ -139,13 +139,13 @@
         "daily_change_percent": -1.11,
         "sma50": 747.47,
         "rsi14": 34.65,
-        "volume_ratio_20d": 0.85,
+        "volume_ratio_20d": 0.86,
         "trend_direction": "below",
         "trend_days": 31,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 顯示可能偏超賣",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": true
       },
@@ -156,13 +156,13 @@
         "daily_change_percent": -1.37,
         "sma50": 686.34,
         "rsi14": 43.04,
-        "volume_ratio_20d": 0.69,
+        "volume_ratio_20d": 0.7,
         "trend_direction": "below",
         "trend_days": 32,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": true
       },
@@ -179,7 +179,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": true
       },
@@ -190,13 +190,13 @@
         "daily_change_percent": -0.89,
         "sma50": 274.55,
         "rsi14": 42.36,
-        "volume_ratio_20d": 1.17,
+        "volume_ratio_20d": 1.18,
         "trend_direction": "below",
         "trend_days": 7,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": true
       },
@@ -213,7 +213,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 顯示可能偏超賣",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -224,13 +224,13 @@
         "daily_change_percent": -2.66,
         "sma50": 509.25,
         "rsi14": 25.88,
-        "volume_ratio_20d": 0.98,
+        "volume_ratio_20d": 0.99,
         "trend_direction": "below",
         "trend_days": 20,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 顯示可能偏超賣",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -247,7 +247,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 顯示可能偏超賣",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -258,13 +258,13 @@
         "daily_change_percent": 0.35,
         "sma50": 256.53,
         "rsi14": 48.08,
-        "volume_ratio_20d": 0.89,
+        "volume_ratio_20d": 0.9,
         "trend_direction": "below",
         "trend_days": 3,
         "status": "neutral",
         "status_text": "中性",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -281,7 +281,7 @@
         "status": "bullish",
         "status_text": "偏多",
         "explanation": "價格在 50 日均線之上；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -298,7 +298,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -315,7 +315,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -332,7 +332,7 @@
         "status": "bullish",
         "status_text": "偏多",
         "explanation": "價格在 50 日均線之上；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -343,13 +343,13 @@
         "daily_change_percent": -2.8,
         "sma50": 507.18,
         "rsi14": 42.22,
-        "volume_ratio_20d": 0.61,
+        "volume_ratio_20d": 0.62,
         "trend_direction": "below",
         "trend_days": 21,
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       },
@@ -366,7 +366,7 @@
         "status": "bearish",
         "status_text": "偏空",
         "explanation": "價格在 50 日均線之下；RSI 顯示可能偏超賣",
-        "data_points": 127,
+        "data_points": 126,
         "data_source": "Yahoo Finance Chart endpoint",
         "from_cache": false
       }
@@ -651,103 +651,48 @@
   "news": {
     "top_stories": [
       {
-        "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-        "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
-        "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+        "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+        "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-14 21:52 UTC",
-        "published_at": "2026-12-14T21:52:00+00:00",
-        "age_hours": 7.38,
-        "sentiment": "negative",
-        "sentiment_reason": "市場負面關鍵字較多",
-        "relevance_score": 4,
-        "relevance_reasons": [
-          "匹配 watchlist：SPY",
-          "包含市場關鍵字：stock, market, nasdaq"
-        ],
-        "related_symbols": [
-          "SPY"
-        ]
-      },
-      {
-        "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-        "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
-        "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-14 21:30 UTC",
-        "published_at": "2026-12-14T21:30:00+00:00",
-        "age_hours": 7.74,
-        "sentiment": "positive",
-        "sentiment_reason": "市場正面關鍵字較多",
-        "relevance_score": 4,
-        "relevance_reasons": [
-          "匹配 watchlist：META, GOOGL",
-          "包含市場關鍵字：shares, earnings, investor"
-        ],
-        "related_symbols": [
-          "META",
-          "GOOGL"
-        ]
-      },
-      {
-        "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
-        "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
-        "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-14 21:25 UTC",
-        "published_at": "2026-12-14T21:25:00+00:00",
-        "age_hours": 7.83,
+        "published": "2026-12-15 23:07 UTC",
+        "published_at": "2026-12-15T23:07:00+00:00",
+        "age_hours": 2.06,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 4,
         "relevance_reasons": [
           "匹配 watchlist：NVDA",
-          "包含市場關鍵字：revenue, analyst"
+          "包含市場關鍵字：stock, analyst"
         ],
         "related_symbols": [
           "NVDA"
         ]
       },
       {
-        "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
-        "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
-        "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+        "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+        "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+        "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-15 00:07 UTC",
-        "published_at": "2026-12-15T00:07:00+00:00",
-        "age_hours": 5.13,
+        "published": "2026-12-15 21:24 UTC",
+        "published_at": "2026-12-15T21:24:00+00:00",
+        "age_hours": 3.78,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
         "relevance_reasons": [
-          "包含市場關鍵字：earnings, investor, quarter"
+          "包含市場關鍵字：merger"
         ],
         "related_symbols": []
       },
       {
-        "title": "Why this stock-market correction still hasn’t hit bottom",
-        "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
-        "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+        "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+        "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+        "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-14 21:59 UTC",
-        "published_at": "2026-12-14T21:59:00+00:00",
-        "age_hours": 7.26,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, market"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
-        "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
-        "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-14 21:39 UTC",
-        "published_at": "2026-12-14T21:39:00+00:00",
-        "age_hours": 7.59,
+        "published": "2026-12-15 21:08 UTC",
+        "published_at": "2026-12-15T21:08:00+00:00",
+        "age_hours": 4.04,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -758,9 +703,9 @@
       }
     ],
     "sentiment_summary": {
-      "positive": 1,
-      "neutral": 4,
-      "negative": 1
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
     },
     "errors": [
       "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories",
