@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T18:49:34.959851+00:00",
-  "data_updated_at": "2026-12-19T18:49:34.959851+00:00",
+  "generated_at": "2026-12-19T22:04:39.649560+00:00",
+  "data_updated_at": "2026-12-19T22:04:39.649560+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-19T18:49:34.959851+00:00",
+    "generated_at": "2026-12-19T22:04:39.649560+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 3,
+      "article_count": 2,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -660,23 +660,20 @@
   "news": {
     "top_stories": [
       {
-        "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
-        "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
-        "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+        "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-19 13:31 UTC",
-        "published_at": "2026-12-19T13:31:00+00:00",
-        "age_hours": 5.31,
-        "sentiment": "negative",
-        "sentiment_reason": "市場負面關鍵字較多",
-        "relevance_score": 4,
+        "published": "2026-12-19 19:31 UTC",
+        "published_at": "2026-12-19T19:31:00+00:00",
+        "age_hours": 2.56,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
         "relevance_reasons": [
-          "匹配 watchlist：SPY",
-          "包含市場關鍵字：stock, market, s&p"
+          "包含市場關鍵字：stock, stocks, analyst"
         ],
-        "related_symbols": [
-          "SPY"
-        ]
+        "related_symbols": []
       },
       {
         "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
@@ -685,7 +682,7 @@
         "source": "MarketWatch",
         "published": "2026-12-19 14:00 UTC",
         "published_at": "2026-12-19T14:00:00+00:00",
-        "age_hours": 4.83,
+        "age_hours": 8.08,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -693,28 +690,12 @@
           "包含市場關鍵字：interest rate, inflation, economy"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
-        "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
-        "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19 13:20 UTC",
-        "published_at": "2026-12-19T13:20:00+00:00",
-        "age_hours": 5.5,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：wall street"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 0,
       "neutral": 2,
-      "negative": 1
+      "negative": 0
     },
     "errors": [
       "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories",
