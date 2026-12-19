@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T08:35:35.436948+00:00",
-  "data_updated_at": "2026-12-19T08:35:35.436948+00:00",
+  "generated_at": "2026-12-19T14:38:39.012720+00:00",
+  "data_updated_at": "2026-12-19T14:38:39.012720+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-19T08:35:35.436948+00:00",
+    "generated_at": "2026-12-19T14:38:39.012720+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 5,
+      "article_count": 6,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -660,23 +660,71 @@
   "news": {
     "top_stories": [
       {
-        "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
-        "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the year.",
-        "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+        "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+        "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500",
+        "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-18 21:47 UTC",
-        "published_at": "2026-12-18T21:47:00+00:00",
-        "age_hours": 10.81,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
+        "published": "2026-12-19 13:31 UTC",
+        "published_at": "2026-12-19T13:31:00+00:00",
+        "age_hours": 1.13,
+        "sentiment": "negative",
+        "sentiment_reason": "市場負面關鍵字較多",
         "relevance_score": 4,
         "relevance_reasons": [
-          "匹配 watchlist：NVDA",
-          "包含市場關鍵字：stock, market"
+          "匹配 watchlist：SPY",
+          "包含市場關鍵字：stock, market, s&p"
         ],
         "related_symbols": [
-          "NVDA"
+          "SPY"
         ]
+      },
+      {
+        "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+        "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+        "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-19 14:00 UTC",
+        "published_at": "2026-12-19T14:00:00+00:00",
+        "age_hours": 0.65,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：interest rate, inflation, economy"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+        "summary": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+        "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-19 13:20 UTC",
+        "published_at": "2026-12-19T13:20:00+00:00",
+        "age_hours": 1.31,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：wall street"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+        "summary": "These overlooked companies may emerge as winners from Washington’s political shakeup",
+        "link": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-19 12:30 UTC",
+        "published_at": "2026-12-19T12:30:00+00:00",
+        "age_hours": 2.15,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, stocks"
+        ],
+        "related_symbols": []
       },
       {
         "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
@@ -685,7 +733,7 @@
         "source": "MarketWatch",
         "published": "2026-12-18 23:12 UTC",
         "published_at": "2026-12-18T23:12:00+00:00",
-        "age_hours": 9.4,
+        "age_hours": 15.45,
         "sentiment": "positive",
         "sentiment_reason": "市場正面關鍵字較多",
         "relevance_score": 1,
@@ -701,7 +749,7 @@
         "source": "MarketWatch",
         "published": "2026-12-18 22:01 UTC",
         "published_at": "2026-12-18T22:01:00+00:00",
-        "age_hours": 10.58,
+        "age_hours": 16.63,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -709,43 +757,11 @@
           "包含市場關鍵字：stock, stocks, analyst"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
-        "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-        "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 21:37 UTC",
-        "published_at": "2026-12-18T21:37:00+00:00",
-        "age_hours": 10.98,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, dow"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
-        "summary": "You’ve heard of a run on a bank. But one of the biggest threats to Wall Street firms in 2026 has been a run on the rainmaker.",
-        "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 20:47 UTC",
-        "published_at": "2026-12-18T20:47:00+00:00",
-        "age_hours": 11.81,
-        "sentiment": "negative",
-        "sentiment_reason": "市場負面關鍵字較多",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, wall street"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 1,
-      "neutral": 3,
+      "neutral": 4,
       "negative": 1
     },
     "errors": [
