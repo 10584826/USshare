@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T14:38:39.012720+00:00",
-  "data_updated_at": "2026-12-19T14:38:39.012720+00:00",
+  "generated_at": "2026-12-19T18:49:34.959851+00:00",
+  "data_updated_at": "2026-12-19T18:49:34.959851+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-19T14:38:39.012720+00:00",
+    "generated_at": "2026-12-19T18:49:34.959851+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 6,
+      "article_count": 3,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -666,7 +666,7 @@
         "source": "MarketWatch",
         "published": "2026-12-19 13:31 UTC",
         "published_at": "2026-12-19T13:31:00+00:00",
-        "age_hours": 1.13,
+        "age_hours": 5.31,
         "sentiment": "negative",
         "sentiment_reason": "市場負面關鍵字較多",
         "relevance_score": 4,
@@ -685,7 +685,7 @@
         "source": "MarketWatch",
         "published": "2026-12-19 14:00 UTC",
         "published_at": "2026-12-19T14:00:00+00:00",
-        "age_hours": 0.65,
+        "age_hours": 4.83,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -701,7 +701,7 @@
         "source": "MarketWatch",
         "published": "2026-12-19 13:20 UTC",
         "published_at": "2026-12-19T13:20:00+00:00",
-        "age_hours": 1.31,
+        "age_hours": 5.5,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -709,59 +709,11 @@
           "包含市場關鍵字：wall street"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
-        "summary": "These overlooked companies may emerge as winners from Washington’s political shakeup",
-        "link": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19 12:30 UTC",
-        "published_at": "2026-12-19T12:30:00+00:00",
-        "age_hours": 2.15,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-        "summary": "Just seven other U.S. companies have ever cleared that market-cap threshold.",
-        "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 23:12 UTC",
-        "published_at": "2026-12-18T23:12:00+00:00",
-        "age_hours": 15.45,
-        "sentiment": "positive",
-        "sentiment_reason": "市場正面關鍵字較多",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, market"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-        "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 22:01 UTC",
-        "published_at": "2026-12-18T22:01:00+00:00",
-        "age_hours": 16.63,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, analyst"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
-      "positive": 1,
-      "neutral": 4,
+      "positive": 0,
+      "neutral": 2,
       "negative": 1
     },
     "errors": [
