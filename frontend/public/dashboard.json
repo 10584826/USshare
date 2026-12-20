@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T22:04:39.649560+00:00",
-  "data_updated_at": "2026-12-19T22:04:39.649560+00:00",
+  "generated_at": "2026-12-20T00:54:39.775623+00:00",
+  "data_updated_at": "2026-12-20T00:54:39.775623+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-19T22:04:39.649560+00:00",
+    "generated_at": "2026-12-20T00:54:39.775623+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 2,
+      "article_count": 1,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -666,7 +666,7 @@
         "source": "MarketWatch",
         "published": "2026-12-19 19:31 UTC",
         "published_at": "2026-12-19T19:31:00+00:00",
-        "age_hours": 2.56,
+        "age_hours": 5.4,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -674,27 +674,11 @@
           "包含市場關鍵字：stock, stocks, analyst"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-        "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
-        "link": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19 14:00 UTC",
-        "published_at": "2026-12-19T14:00:00+00:00",
-        "age_hours": 8.08,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：interest rate, inflation, economy"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 0,
-      "neutral": 2,
+      "neutral": 1,
       "negative": 0
     },
     "errors": [
