@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T12:16:47.764776+00:00",
-  "data_updated_at": "2026-12-20T12:16:47.764776+00:00",
+  "generated_at": "2026-12-20T17:21:29.670752+00:00",
+  "data_updated_at": "2026-12-20T17:21:29.670752+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-20T12:16:47.764776+00:00",
+    "generated_at": "2026-12-20T17:21:29.670752+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 1,
+      "article_count": 4,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -660,13 +660,65 @@
   "news": {
     "top_stories": [
       {
+        "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+        "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
+        "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-20 15:01 UTC",
+        "published_at": "2026-12-20T15:01:00+00:00",
+        "age_hours": 2.34,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 4,
+        "relevance_reasons": [
+          "匹配 watchlist：SPY, NVDA",
+          "包含市場關鍵字：profit, s&p"
+        ],
+        "related_symbols": [
+          "SPY",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+        "summary": "All investors want for Christmas is to break even in December.",
+        "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-20 14:59 UTC",
+        "published_at": "2026-12-20T14:59:00+00:00",
+        "age_hours": 2.38,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, stocks, investor"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+        "summary": "Contrarian analysts continue to believe the market’s trend is down",
+        "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-20 13:00 UTC",
+        "published_at": "2026-12-20T13:00:00+00:00",
+        "age_hours": 4.36,
+        "sentiment": "positive",
+        "sentiment_reason": "市場正面關鍵字較多",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, stocks, market"
+        ],
+        "related_symbols": []
+      },
+      {
         "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
         "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
         "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-19 19:31 UTC",
         "published_at": "2026-12-19T19:31:00+00:00",
-        "age_hours": 16.77,
+        "age_hours": 21.84,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -677,8 +729,8 @@
       }
     ],
     "sentiment_summary": {
-      "positive": 0,
-      "neutral": 1,
+      "positive": 1,
+      "neutral": 3,
       "negative": 0
     },
     "errors": [
