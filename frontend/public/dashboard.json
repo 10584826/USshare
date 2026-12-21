@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-20T23:51:34.733817+00:00",
-  "data_updated_at": "2026-12-20T23:51:34.733817+00:00",
+  "generated_at": "2026-12-21T05:30:05.266931+00:00",
+  "data_updated_at": "2026-12-21T05:30:05.266931+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-20T23:51:34.733817+00:00",
+    "generated_at": "2026-12-21T05:30:05.266931+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 4,
+      "article_count": 3,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -666,7 +666,7 @@
         "source": "MarketWatch",
         "published": "2026-12-20 15:01 UTC",
         "published_at": "2026-12-20T15:01:00+00:00",
-        "age_hours": 8.85,
+        "age_hours": 14.49,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 4,
@@ -686,7 +686,7 @@
         "source": "MarketWatch",
         "published": "2026-12-20 14:59 UTC",
         "published_at": "2026-12-20T14:59:00+00:00",
-        "age_hours": 8.88,
+        "age_hours": 14.52,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -702,7 +702,7 @@
         "source": "MarketWatch",
         "published": "2026-12-20 13:00 UTC",
         "published_at": "2026-12-20T13:00:00+00:00",
-        "age_hours": 10.86,
+        "age_hours": 16.5,
         "sentiment": "positive",
         "sentiment_reason": "市場正面關鍵字較多",
         "relevance_score": 1,
@@ -710,27 +710,11 @@
           "包含市場關鍵字：stock, stocks, market"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-        "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19 19:31 UTC",
-        "published_at": "2026-12-19T19:31:00+00:00",
-        "age_hours": 28.35,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, analyst"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 1,
-      "neutral": 3,
+      "neutral": 2,
       "negative": 0
     },
     "errors": [
