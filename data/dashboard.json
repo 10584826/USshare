@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T05:30:05.266931+00:00",
-  "data_updated_at": "2026-12-21T05:30:05.266931+00:00",
+  "generated_at": "2026-12-21T13:31:44.686641+00:00",
+  "data_updated_at": "2026-12-21T13:31:44.686641+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-21T05:30:05.266931+00:00",
+    "generated_at": "2026-12-21T13:31:44.686641+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 3,
+      "article_count": 5,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -97,16 +97,16 @@
     ],
     "vix": {
       "symbol": "^VIX",
-      "latest_price": 17.39,
-      "previous_close": 20.38,
-      "daily_change_percent": -14.67,
-      "sma50": 21.34,
-      "rsi14": 42.29,
+      "latest_price": 17.36,
+      "previous_close": 17.39,
+      "daily_change_percent": -0.17,
+      "sma50": 21.39,
+      "rsi14": 46.48,
       "volume_ratio_20d": null,
       "trend_direction": "below",
-      "trend_days": 2,
-      "status": "bearish",
-      "status_text": "偏空",
+      "trend_days": 3,
+      "status": "neutral",
+      "status_text": "中性",
       "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
       "data_points": 130,
       "data_source": "Yahoo Finance Chart endpoint",
@@ -660,51 +660,82 @@
   "news": {
     "top_stories": [
       {
-        "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-        "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-        "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+        "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+        "summary": "Slowing U.S. population growth, rising retirements and artificial-intelligence layoffs put a durable and simple investing strategy in peril, a new report warns.",
+        "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-20 15:01 UTC",
-        "published_at": "2026-12-20T15:01:00+00:00",
-        "age_hours": 14.49,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
+        "published": "2026-12-21 11:21 UTC",
+        "published_at": "2026-12-21T11:21:00+00:00",
+        "age_hours": 2.18,
+        "sentiment": "negative",
+        "sentiment_reason": "市場負面關鍵字較多",
         "relevance_score": 4,
         "relevance_reasons": [
-          "匹配 watchlist：SPY, NVDA",
-          "包含市場關鍵字：profit, s&p"
+          "匹配 watchlist：SPY",
+          "包含市場關鍵字：s&p"
         ],
         "related_symbols": [
-          "SPY",
-          "NVDA"
+          "SPY"
         ]
       },
       {
-        "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-        "summary": "All investors want for Christmas is to break even in December.",
-        "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+        "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+        "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
+        "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-20 14:59 UTC",
-        "published_at": "2026-12-20T14:59:00+00:00",
-        "age_hours": 14.52,
+        "published": "2026-12-21 13:04 UTC",
+        "published_at": "2026-12-21T13:04:00+00:00",
+        "age_hours": 0.46,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
         "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, investor"
+          "包含市場關鍵字：analyst"
         ],
         "related_symbols": []
       },
       {
-        "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-        "summary": "Contrarian analysts continue to believe the market’s trend is down",
-        "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+        "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
+        "summary": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
+        "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-20 13:00 UTC",
-        "published_at": "2026-12-20T13:00:00+00:00",
-        "age_hours": 16.5,
+        "published": "2026-12-21 12:24 UTC",
+        "published_at": "2026-12-21T12:24:00+00:00",
+        "age_hours": 1.13,
         "sentiment": "positive",
         "sentiment_reason": "市場正面關鍵字較多",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：investor, wall street"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
+        "summary": "The market maker attributed stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
+        "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 12:24 UTC",
+        "published_at": "2026-12-21T12:24:00+00:00",
+        "age_hours": 1.13,
+        "sentiment": "positive",
+        "sentiment_reason": "市場正面關鍵字較多",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, market"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+        "summary": "The bond market has worked out before the Federal Reserve that it’s probably tightened enough already. The lag between yields topping and stocks bottoming is exactly the same as 2018, Morgan Stanley says.",
+        "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 10:21 UTC",
+        "published_at": "2026-12-21T10:21:00+00:00",
+        "age_hours": 3.18,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
         "relevance_reasons": [
           "包含市場關鍵字：stock, stocks, market"
@@ -713,9 +744,9 @@
       }
     ],
     "sentiment_summary": {
-      "positive": 1,
+      "positive": 2,
       "neutral": 2,
-      "negative": 0
+      "negative": 1
     },
     "errors": [
       "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories",
