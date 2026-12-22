@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T03:19:10.018545+00:00",
-  "data_updated_at": "2026-12-22T03:19:10.018545+00:00",
+  "generated_at": "2026-12-22T10:47:19.066006+00:00",
+  "data_updated_at": "2026-12-22T10:47:19.066006+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-22T03:19:10.018545+00:00",
+    "generated_at": "2026-12-22T10:47:19.066006+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 5,
+      "article_count": 3,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -97,18 +97,18 @@
     ],
     "vix": {
       "symbol": "^VIX",
-      "latest_price": 17.0,
-      "previous_close": 17.39,
-      "daily_change_percent": -2.24,
-      "sma50": 21.38,
-      "rsi14": 45.86,
+      "latest_price": 17.72,
+      "previous_close": 17.0,
+      "daily_change_percent": 4.24,
+      "sma50": 21.43,
+      "rsi14": 48.78,
       "volume_ratio_20d": null,
       "trend_direction": "below",
-      "trend_days": 3,
+      "trend_days": 4,
       "status": "neutral",
       "status_text": "中性",
       "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-      "data_points": 130,
+      "data_points": 131,
       "data_source": "Yahoo Finance Chart endpoint",
       "from_cache": false
     },
@@ -654,60 +654,36 @@
   "news": {
     "top_stories": [
       {
-        "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-        "summary": "Anthropic’s stock pares losses but still ends lower on its first day in the Nasdaq-100.",
-        "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+        "title": "Goldman’s economics team got more right than wrong — except the part that mattered most to your wallet",
+        "summary": "In a year of surprises, Goldman Sachs economists got more right than wrong in predicting how the economy would evolve — with one notable miss.",
+        "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-21 21:47 UTC",
-        "published_at": "2026-12-21T21:47:00+00:00",
-        "age_hours": 5.54,
+        "published": "2026-12-22 10:18 UTC",
+        "published_at": "2026-12-22T10:18:00+00:00",
+        "age_hours": 0.49,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 4,
+        "relevance_score": 1,
         "relevance_reasons": [
-          "匹配 watchlist：QQQ",
-          "包含市場關鍵字：stock, market, nasdaq"
+          "包含市場關鍵字：economy, economic"
         ],
-        "related_symbols": [
-          "QQQ"
-        ]
+        "related_symbols": []
       },
       {
-        "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-        "summary": "The launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative.",
-        "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+        "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
+        "summary": "Earnings revisions have slowed markedly in the last quarter of 2026, removing some of the impetus behind stocks. Good fourth-quarter numbers hitting the tape in January could fuel further gains.",
+        "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-21 21:30 UTC",
-        "published_at": "2026-12-21T21:30:00+00:00",
-        "age_hours": 5.82,
+        "published": "2026-12-22 10:13 UTC",
+        "published_at": "2026-12-22T10:13:00+00:00",
+        "age_hours": 0.57,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 4,
+        "relevance_score": 1,
         "relevance_reasons": [
-          "匹配 watchlist：GOOGL",
-          "包含市場關鍵字：stock"
+          "包含市場關鍵字：stock, stocks, earnings"
         ],
-        "related_symbols": [
-          "GOOGL"
-        ]
-      },
-      {
-        "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-        "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
-        "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21 22:07 UTC",
-        "published_at": "2026-12-21T22:07:00+00:00",
-        "age_hours": 5.2,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 3,
-        "relevance_reasons": [
-          "匹配 watchlist：NVDA"
-        ],
-        "related_symbols": [
-          "NVDA"
-        ]
+        "related_symbols": []
       },
       {
         "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
@@ -716,7 +692,7 @@
         "source": "MarketWatch",
         "published": "2026-12-21 23:25 UTC",
         "published_at": "2026-12-21T23:25:00+00:00",
-        "age_hours": 3.9,
+        "age_hours": 11.37,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -724,27 +700,11 @@
           "包含市場關鍵字：shares"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-        "summary": "A joint venture between AT&T, Verizon and T-Mobile is linking up with AST SpaceMobile, which acts as a chief rival to SpaceX in the satellite-technology market.",
-        "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21 21:32 UTC",
-        "published_at": "2026-12-21T21:32:00+00:00",
-        "age_hours": 5.79,
-        "sentiment": "positive",
-        "sentiment_reason": "市場正面關鍵字較多",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, market"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
-      "positive": 1,
-      "neutral": 4,
+      "positive": 0,
+      "neutral": 3,
       "negative": 0
     },
     "errors": [
