@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T16:51:10.775684+00:00",
-  "data_updated_at": "2026-12-25T16:51:10.775684+00:00",
+  "generated_at": "2026-12-25T21:56:15.848989+00:00",
+  "data_updated_at": "2026-12-25T21:56:15.848989+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-25T16:51:10.775684+00:00",
+    "generated_at": "2026-12-25T21:56:15.848989+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 2,
+      "article_count": 1,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -663,7 +663,7 @@
         "source": "MarketWatch",
         "published": "2026-12-24 21:00 UTC",
         "published_at": "2026-12-24T21:00:00+00:00",
-        "age_hours": 19.86,
+        "age_hours": 24.94,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -671,27 +671,11 @@
           "包含市場關鍵字：stock, market, markets"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-        "summary": "SpaceX’s big spending is key to revving power stocks once more, according to Jefferies analysts.",
-        "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-24 19:08 UTC",
-        "published_at": "2026-12-24T19:08:00+00:00",
-        "age_hours": 21.72,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, analyst"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 0,
-      "neutral": 2,
+      "neutral": 1,
       "negative": 0
     },
     "errors": [
