@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T09:30:28.983085+00:00",
-  "data_updated_at": "2026-12-25T09:30:28.983085+00:00",
+  "generated_at": "2026-12-25T16:51:10.775684+00:00",
+  "data_updated_at": "2026-12-25T16:51:10.775684+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-25T09:30:28.983085+00:00",
+    "generated_at": "2026-12-25T16:51:10.775684+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 3,
+      "article_count": 2,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -663,7 +663,7 @@
         "source": "MarketWatch",
         "published": "2026-12-24 21:00 UTC",
         "published_at": "2026-12-24T21:00:00+00:00",
-        "age_hours": 12.51,
+        "age_hours": 19.86,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -679,7 +679,7 @@
         "source": "MarketWatch",
         "published": "2026-12-24 19:08 UTC",
         "published_at": "2026-12-24T19:08:00+00:00",
-        "age_hours": 14.38,
+        "age_hours": 21.72,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -687,27 +687,11 @@
           "包含市場關鍵字：stock, stocks, analyst"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-        "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
-        "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-24 18:24 UTC",
-        "published_at": "2026-12-24T18:24:00+00:00",
-        "age_hours": 15.11,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：market"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 0,
-      "neutral": 3,
+      "neutral": 2,
       "negative": 0
     },
     "errors": [
