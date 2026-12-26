@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T19:42:37.590937+00:00",
-  "data_updated_at": "2026-12-26T19:42:37.590937+00:00",
+  "generated_at": "2026-12-26T23:00:25.073429+00:00",
+  "data_updated_at": "2026-12-26T23:00:25.073429+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-26T19:42:37.590937+00:00",
+    "generated_at": "2026-12-26T23:00:25.073429+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 1,
+      "article_count": 0,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -655,26 +655,9 @@
     "disclaimer": "Alert 僅根據簡化技術條件產生，不構成投資建議或買賣指令。"
   },
   "news": {
-    "top_stories": [
-      {
-        "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-        "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors.",
-        "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-26 17:10 UTC",
-        "published_at": "2026-12-26T17:10:00+00:00",
-        "age_hours": 2.55,
-        "sentiment": "positive",
-        "sentiment_reason": "市場正面關鍵字較多",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, investor"
-        ],
-        "related_symbols": []
-      }
-    ],
+    "top_stories": [],
     "sentiment_summary": {
-      "positive": 1,
+      "positive": 0,
       "neutral": 0,
       "negative": 0
     },
