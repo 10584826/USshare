@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T09:04:25.307985+00:00",
-  "data_updated_at": "2026-12-26T09:04:25.307985+00:00",
+  "generated_at": "2026-12-26T15:40:14.584105+00:00",
+  "data_updated_at": "2026-12-26T15:40:14.584105+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-26T09:04:25.307985+00:00",
+    "generated_at": "2026-12-26T15:40:14.584105+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 1,
+      "article_count": 2,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -657,24 +657,46 @@
   "news": {
     "top_stories": [
       {
-        "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-        "summary": "Friday, Dec. 25, will see plenty of closures for the holiday. Here’s how financial markets, banks and mail delivery will be affected.",
-        "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+        "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+        "summary": "Nvidia and Micron are poised to lift S&P 500 profit growth for one more year. Then come the tough questions.",
+        "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-24 21:00 UTC",
-        "published_at": "2026-12-24T21:00:00+00:00",
-        "age_hours": 36.08,
+        "published": "2026-12-26 13:01 UTC",
+        "published_at": "2026-12-26T13:01:00+00:00",
+        "age_hours": 2.66,
+        "sentiment": "positive",
+        "sentiment_reason": "市場正面關鍵字較多",
+        "relevance_score": 4,
+        "relevance_reasons": [
+          "匹配 watchlist：SPY, NVDA",
+          "包含市場關鍵字：earnings, profit, s&p"
+        ],
+        "related_symbols": [
+          "SPY",
+          "NVDA"
+        ]
+      },
+      {
+        "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+        "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+        "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-26 14:04 UTC",
+        "published_at": "2026-12-26T14:04:00+00:00",
+        "age_hours": 1.61,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
+        "relevance_score": 3,
         "relevance_reasons": [
-          "包含市場關鍵字：stock, market, markets"
+          "匹配 watchlist：AMZN"
         ],
-        "related_symbols": []
+        "related_symbols": [
+          "AMZN"
+        ]
       }
     ],
     "sentiment_summary": {
-      "positive": 0,
+      "positive": 1,
       "neutral": 1,
       "negative": 0
     },
