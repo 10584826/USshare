@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T09:26:35.914402+00:00",
-  "data_updated_at": "2026-12-27T09:26:35.914402+00:00",
+  "generated_at": "2026-12-27T16:37:46.224237+00:00",
+  "data_updated_at": "2026-12-27T16:37:46.224237+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-27T09:26:35.914402+00:00",
+    "generated_at": "2026-12-27T16:37:46.224237+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 0,
+      "article_count": 3,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -655,10 +655,59 @@
     "disclaimer": "Alert 僅根據簡化技術條件產生，不構成投資建議或買賣指令。"
   },
   "news": {
-    "top_stories": [],
+    "top_stories": [
+      {
+        "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+        "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+        "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 15:25 UTC",
+        "published_at": "2026-12-27T15:25:00+00:00",
+        "age_hours": 1.21,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, market, investor"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+        "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decades. Will Santa deliver for investors this year?",
+        "link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 14:00 UTC",
+        "published_at": "2026-12-27T14:00:00+00:00",
+        "age_hours": 2.63,
+        "sentiment": "positive",
+        "sentiment_reason": "市場正面關鍵字較多",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：investor, wall street"
+        ],
+        "related_symbols": []
+      },
+      {
+        "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+        "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research",
+        "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 13:15 UTC",
+        "published_at": "2026-12-27T13:15:00+00:00",
+        "age_hours": 3.38,
+        "sentiment": "neutral",
+        "sentiment_reason": "沒有明確方向性市場訊號",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, market"
+        ],
+        "related_symbols": []
+      }
+    ],
     "sentiment_summary": {
-      "positive": 0,
-      "neutral": 0,
+      "positive": 1,
+      "neutral": 2,
       "negative": 0
     },
     "errors": [
