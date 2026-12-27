@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T16:37:46.224237+00:00",
-  "data_updated_at": "2026-12-27T16:37:46.224237+00:00",
+  "generated_at": "2026-12-27T21:00:19.417446+00:00",
+  "data_updated_at": "2026-12-27T21:00:19.417446+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-27T16:37:46.224237+00:00",
+    "generated_at": "2026-12-27T21:00:19.417446+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 3,
+      "article_count": 4,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -657,13 +657,29 @@
   "news": {
     "top_stories": [
       {
+        "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+        "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+        "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 18:29 UTC",
+        "published_at": "2026-12-27T18:29:00+00:00",
+        "age_hours": 2.52,
+        "sentiment": "negative",
+        "sentiment_reason": "市場負面關鍵字較多",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：stock, stocks, market"
+        ],
+        "related_symbols": []
+      },
+      {
         "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
         "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
         "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-27 15:25 UTC",
         "published_at": "2026-12-27T15:25:00+00:00",
-        "age_hours": 1.21,
+        "age_hours": 5.59,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -679,7 +695,7 @@
         "source": "MarketWatch",
         "published": "2026-12-27 14:00 UTC",
         "published_at": "2026-12-27T14:00:00+00:00",
-        "age_hours": 2.63,
+        "age_hours": 7.01,
         "sentiment": "positive",
         "sentiment_reason": "市場正面關鍵字較多",
         "relevance_score": 1,
@@ -695,7 +711,7 @@
         "source": "MarketWatch",
         "published": "2026-12-27 13:15 UTC",
         "published_at": "2026-12-27T13:15:00+00:00",
-        "age_hours": 3.38,
+        "age_hours": 7.76,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -708,7 +724,7 @@
     "sentiment_summary": {
       "positive": 1,
       "neutral": 2,
-      "negative": 0
+      "negative": 1
     },
     "errors": [
       "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories",
