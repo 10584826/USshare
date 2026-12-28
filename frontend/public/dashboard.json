@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T01:01:32.203766+00:00",
-  "data_updated_at": "2026-12-28T01:01:32.203766+00:00",
+  "generated_at": "2026-12-28T08:03:18.106616+00:00",
+  "data_updated_at": "2026-12-28T08:03:18.106616+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2026-12-28T01:01:32.203766+00:00",
+    "generated_at": "2026-12-28T08:03:18.106616+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -108,7 +108,7 @@
       "status": "bearish",
       "status_text": "偏空",
       "explanation": "價格在 50 日均線之下；RSI 位於相對中間區域",
-      "data_points": 130,
+      "data_points": 128,
       "data_source": "Yahoo Finance Chart endpoint",
       "from_cache": false
     },
@@ -663,7 +663,7 @@
         "source": "MarketWatch",
         "published": "2026-12-27 18:29 UTC",
         "published_at": "2026-12-27T18:29:00+00:00",
-        "age_hours": 6.55,
+        "age_hours": 13.58,
         "sentiment": "negative",
         "sentiment_reason": "市場負面關鍵字較多",
         "relevance_score": 1,
@@ -679,7 +679,7 @@
         "source": "MarketWatch",
         "published": "2026-12-27 15:25 UTC",
         "published_at": "2026-12-27T15:25:00+00:00",
-        "age_hours": 9.61,
+        "age_hours": 16.64,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
