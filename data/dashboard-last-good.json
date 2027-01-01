@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T17:43:31.720108+00:00",
-  "data_updated_at": "2027-01-01T17:43:31.720108+00:00",
+  "generated_at": "2027-01-01T22:53:08.027623+00:00",
+  "data_updated_at": "2027-01-01T22:53:08.027623+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2027-01-01T17:43:31.720108+00:00",
+    "generated_at": "2027-01-01T22:53:08.027623+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -653,18 +653,18 @@
   "news": {
     "top_stories": [
       {
-        "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-        "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
-        "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+        "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+        "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+        "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2027-01-01 14:51 UTC",
-        "published_at": "2027-01-01T14:51:00+00:00",
-        "age_hours": 2.88,
+        "published": "2027-01-01 18:04 UTC",
+        "published_at": "2027-01-01T18:04:00+00:00",
+        "age_hours": 4.82,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
         "relevance_reasons": [
-          "包含市場關鍵字：market"
+          "包含市場關鍵字：stock, stocks, investor"
         ],
         "related_symbols": []
       }
