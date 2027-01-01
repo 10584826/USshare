@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T09:42:48.131796+00:00",
-  "data_updated_at": "2027-01-01T09:42:48.131796+00:00",
+  "generated_at": "2027-01-01T17:43:31.720108+00:00",
+  "data_updated_at": "2027-01-01T17:43:31.720108+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2027-01-01T09:42:48.131796+00:00",
+    "generated_at": "2027-01-01T17:43:31.720108+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 5,
+      "article_count": 1,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -653,50 +653,13 @@
   "news": {
     "top_stories": [
       {
-        "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-        "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
-        "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-31 20:35 UTC",
-        "published_at": "2026-12-31T20:35:00+00:00",
-        "age_hours": 13.13,
-        "sentiment": "negative",
-        "sentiment_reason": "市場負面關鍵字較多",
-        "relevance_score": 4,
-        "relevance_reasons": [
-          "匹配 watchlist：NVDA",
-          "包含市場關鍵字：stock, dow, analyst"
-        ],
-        "related_symbols": [
-          "NVDA"
-        ]
-      },
-      {
-        "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-        "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-        "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-31 18:01 UTC",
-        "published_at": "2026-12-31T18:01:00+00:00",
-        "age_hours": 15.7,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 3,
-        "relevance_reasons": [
-          "匹配 watchlist：COST"
-        ],
-        "related_symbols": [
-          "COST"
-        ]
-      },
-      {
         "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
         "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
         "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-31 23:07 UTC",
-        "published_at": "2026-12-31T23:07:00+00:00",
-        "age_hours": 10.6,
+        "published": "2027-01-01 14:51 UTC",
+        "published_at": "2027-01-01T14:51:00+00:00",
+        "age_hours": 2.88,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -704,44 +667,12 @@
           "包含市場關鍵字：market"
         ],
         "related_symbols": []
-      },
-      {
-        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-        "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-        "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-31 18:43 UTC",
-        "published_at": "2026-12-31T18:43:00+00:00",
-        "age_hours": 15.0,
-        "sentiment": "negative",
-        "sentiment_reason": "市場負面關鍵字較多",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, stocks, market"
-        ],
-        "related_symbols": []
-      },
-      {
-        "title": "How the stock market has been transformed heading into 2027",
-        "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-        "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-31 18:16 UTC",
-        "published_at": "2026-12-31T18:16:00+00:00",
-        "age_hours": 15.45,
-        "sentiment": "neutral",
-        "sentiment_reason": "沒有明確方向性市場訊號",
-        "relevance_score": 1,
-        "relevance_reasons": [
-          "包含市場關鍵字：stock, market, markets"
-        ],
-        "related_symbols": []
       }
     ],
     "sentiment_summary": {
       "positive": 0,
-      "neutral": 3,
-      "negative": 2
+      "neutral": 1,
+      "negative": 0
     },
     "errors": [
       "Yahoo Finance: 404 Client Error: Not Found for url: https://finance.yahoo.com/rss/topstories",
