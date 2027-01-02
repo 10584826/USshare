@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T22:53:08.027623+00:00",
-  "data_updated_at": "2027-01-01T22:53:08.027623+00:00",
+  "generated_at": "2027-01-02T03:25:59.166823+00:00",
+  "data_updated_at": "2027-01-02T03:25:59.166823+00:00",
   "health": {
     "status": "partial",
     "is_stale": true,
-    "generated_at": "2027-01-01T22:53:08.027623+00:00",
+    "generated_at": "2027-01-02T03:25:59.166823+00:00",
     "market": {
       "status": "ok",
       "successful_count": 4,
@@ -17,7 +17,7 @@
     },
     "news": {
       "status": "partial",
-      "article_count": 1,
+      "article_count": 2,
       "failed_count": 2
     },
     "total_error_count": 2,
@@ -653,13 +653,29 @@
   "news": {
     "top_stories": [
       {
+        "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+        "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+        "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02 02:26 UTC",
+        "published_at": "2027-01-02T02:26:00+00:00",
+        "age_hours": 1.0,
+        "sentiment": "positive",
+        "sentiment_reason": "市場正面關鍵字較多",
+        "relevance_score": 1,
+        "relevance_reasons": [
+          "包含市場關鍵字：market, markets"
+        ],
+        "related_symbols": []
+      },
+      {
         "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
         "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
         "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2027-01-01 18:04 UTC",
         "published_at": "2027-01-01T18:04:00+00:00",
-        "age_hours": 4.82,
+        "age_hours": 9.37,
         "sentiment": "neutral",
         "sentiment_reason": "沒有明確方向性市場訊號",
         "relevance_score": 1,
@@ -670,7 +686,7 @@
       }
     ],
     "sentiment_summary": {
-      "positive": 0,
+      "positive": 1,
       "neutral": 1,
       "negative": 0
     },
